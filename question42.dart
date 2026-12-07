@@ -9,8 +9,5 @@
 //b) Declare a boolean variable called isRegistered and assign it a value of true
 //bool isRegistered = true;
 
-//  print("name");
-//   print(age");
-//   print("averageScore");
-//   print("isRegistered");
+
 // }
