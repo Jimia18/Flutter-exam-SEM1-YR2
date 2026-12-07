@@ -3,7 +3,7 @@ void main() {
 // a) Declare an integer variable called age and assign it a value of 20
 int age = 20;
 
-// if statement to check if age is greater than or equal to 18.Display 'Adult' if condition is true, otherwise display 'Minor'
+// if statement to check if age is greater than or equal to 18.Display 'Adult' if condition is true, otherwise displays 'you are not an adult'
 if (age >= 18) { 
   print('Adult');
 } else {
